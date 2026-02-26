@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Runova — Privacy Policy & Terms of Service</title>
+  <style>
+    :root {
+      --bg: #fafafa;
+      --surface: #ffffff;
+      --text: #1a1a2e;
+      --text-secondary: #555;
+      --accent: #6c5ce7;
+      --border: #e0e0e0;
+      --max-width: 720px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: var(--max-width);
+      margin: 0 auto;
+    }
+    header {
+      text-align: center;
+      margin-bottom: 2.5rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 2px solid var(--border);
+    }
+    header h1 {
+      font-size: 1.8rem;
+      margin-bottom: 0.25rem;
+    }
+    header p {
+      color: var(--text-secondary);
+      font-size: 0.9rem;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+      padding: 0.5rem 1rem;
+      border-radius: 6px;
+      transition: background 0.2s;
+    }
+    nav a:hover { background: #f0eeff; }
+    section { margin-bottom: 3rem; }
+    h2 {
+      font-size: 1.5rem;
+      margin-bottom: 0.5rem;
+      color: var(--accent);
+    }
+    .effective-date {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 1.5rem;
+    }
+    h3 {
+      font-size: 1.1rem;
+      margin-top: 1.5rem;
+      margin-bottom: 0.5rem;
+    }
+    p, ul { margin-bottom: 1rem; }
+    ul { padding-left: 1.5rem; }
+    li { margin-bottom: 0.4rem; }
+    a { color: var(--accent); }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 1rem;
+    }
+    .divider {
+      border: none;
+      border-top: 2px solid var(--border);
+      margin: 3rem 0;
+    }
+    footer {
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 0.8rem;
+      margin-top: 3rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    @media (max-width: 600px) {
+      body { padding: 1rem 0.75rem; }
+      .card { padding: 1rem 1.25rem; }
+      header h1 { font-size: 1.4rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header>
+      <h1>Runova: Couch to 5K</h1>
+      <p>Privacy Policy & Terms of Service</p>
+    </header>
+
+    <nav>
+      <a href="#privacy">Privacy Policy</a>
+      <a href="#terms">Terms of Service</a>
+    </nav>
+
+    <!-- ==================== PRIVACY POLICY ==================== -->
+    <section id="privacy">
+      <h2>Privacy Policy</h2>
+      <p class="effective-date">Effective date: February 23, 2026 &mdash; Last updated: February 26, 2026</p>
+
+      <div class="card">
+        <h3>1. Introduction</h3>
+        <p>
+          Runova ("we", "our", "us") operates the <strong>Runova: Couch to 5K</strong> mobile application
+          (the "App"), available on the Google Play Store. This Privacy Policy explains how we collect,
+          use, store, and protect your personal information when you use our App.
+        </p>
+        <p>
+          By downloading, installing, or using Runova, you agree to the practices described in this
+          Privacy Policy. If you do not agree, please do not use the App.
+        </p>
+        <p>
+          <strong>Publisher:</strong> AR Digital, based in France.<br>
+          <strong>Contact:</strong> <a href="mailto:legal@runova.app">legal@runova.app</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>2. Data We Collect</h3>
+        <p>We collect and process the following categories of data:</p>
+        <ul>
+          <li>
+            <strong>Anonymous identifiers:</strong> We use Firebase Authentication to create an anonymous
+            user ID (UID). No email address, name, phone number, or other personally identifiable
+            information is required to use the App.
+          </li>
+          <li>
+            <strong>Health and fitness data:</strong> With your explicit permission, we read data from
+            Android Health Connect, including daily step counts and exercise sessions (running, walking).
+            This data is accessed in <strong>read-only</strong> mode and used solely to synchronize your
+            real-world activity with in-app creature progression.
+          </li>
+          <li>
+            <strong>Game data:</strong> Creature progress (species, evolution state, XP, happiness),
+            training session history (date, duration, intervals completed), and Couch-to-5K programme
+            advancement are stored in Google Cloud Firestore.
+          </li>
+          <li>
+            <strong>Subscription data:</strong> Purchase and subscription status is managed by RevenueCat.
+            We do not directly collect, store, or process any payment card details or billing information.
+          </li>
+          <li>
+            <strong>Analytics data:</strong> We use Firebase Analytics to collect anonymous usage
+            statistics such as screens viewed and features used. No personally identifiable information
+            is included in analytics events.
+          </li>
+          <li>
+            <strong>Device information:</strong> We may collect basic device metadata (OS version, device
+            model, app version) for crash diagnostics and compatibility purposes.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>3. How We Collect Data</h3>
+        <ul>
+          <li>
+            <strong>Automatically:</strong> An anonymous UID is generated at first launch via Firebase
+            Authentication. Analytics events are collected as you use the App.
+          </li>
+          <li>
+            <strong>With your consent:</strong> Health Connect data is only accessed after you explicitly
+            grant permission through the Android Health Connect permissions dialog. You can revoke this
+            permission at any time.
+          </li>
+          <li>
+            <strong>Through your actions:</strong> Game data (sessions, creature progress) is generated
+            as you interact with the App.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>4. How We Use Your Data</h3>
+        <p>Your data is used exclusively to:</p>
+        <ul>
+          <li>Provide, maintain, and improve the App experience</li>
+          <li>Synchronize fitness activity (steps, runs) with creature progression and XP</li>
+          <li>Track your Couch-to-5K programme advancement</li>
+          <li>Manage your subscription status and premium features</li>
+          <li>Send optional push notifications about your creature's status (if enabled)</li>
+          <li>Diagnose bugs and improve app performance through anonymous analytics</li>
+        </ul>
+        <p>
+          We do <strong>not</strong> use your data for advertising, profiling, or selling to third parties.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>5. Third-Party Services</h3>
+        <p>We use the following third-party services that may process your data:</p>
+        <ul>
+          <li>
+            <strong>Google Firebase</strong> (Authentication, Cloud Firestore, Analytics, Cloud Messaging):
+            Data is processed on Google Cloud infrastructure under
+            <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+            Servers are located in the United States and the European Union.
+          </li>
+          <li>
+            <strong>RevenueCat:</strong> Manages in-app subscriptions and purchase validation. RevenueCat
+            processes transaction identifiers according to their
+            <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Privacy Policy</a>.
+          </li>
+          <li>
+            <strong>Android Health Connect:</strong> We request read-only access to step counts and
+            exercise sessions. Health data is read locally on your device and synced to our servers only
+            as aggregated activity metrics (total steps, session duration). Raw health records are not
+            stored on our servers.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>6. International Data Transfers</h3>
+        <p>
+          Your data may be transferred to and processed on servers located outside your country of
+          residence, including in the United States (Google Cloud, Firebase). These transfers are
+          protected by appropriate safeguards, including Google's compliance with applicable data
+          protection frameworks.
+        </p>
+        <p>
+          If you are located in the European Economic Area (EEA), these transfers are conducted in
+          compliance with the General Data Protection Regulation (GDPR) under Standard Contractual
+          Clauses or equivalent mechanisms.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>7. Data Retention</h3>
+        <ul>
+          <li>
+            <strong>Game data and session history:</strong> Retained as long as your account exists.
+          </li>
+          <li>
+            <strong>Analytics data:</strong> Retained for up to 14 months by Firebase Analytics,
+            then automatically deleted.
+          </li>
+          <li>
+            <strong>Inactive accounts:</strong> Anonymous accounts that have been inactive for 12 months
+            may be automatically deleted along with all associated data.
+          </li>
+        </ul>
+        <p>
+          You may delete all your data at any time from <strong>Settings &gt; Reset all progress</strong>
+          within the App.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>8. Data Security</h3>
+        <p>
+          We implement appropriate technical and organizational measures to protect your data, including:
+        </p>
+        <ul>
+          <li>Encrypted data transmission (HTTPS/TLS) for all network communications</li>
+          <li>Firebase security rules restricting data access to authenticated users and their own data</li>
+          <li>No storage of payment information on our servers</li>
+          <li>Anonymous authentication by default (no personal identifiers required)</li>
+        </ul>
+        <p>
+          While we strive to protect your data, no method of electronic transmission or storage is
+          100% secure. We cannot guarantee absolute security.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>9. Your Rights</h3>
+        <p>You have the right to:</p>
+        <ul>
+          <li><strong>Access</strong> the data we hold about you</li>
+          <li><strong>Rectify</strong> inaccurate data</li>
+          <li><strong>Delete</strong> your data (via Settings &gt; Reset all progress, or by contacting us)</li>
+          <li><strong>Withdraw consent</strong> for Health Connect access at any time via Android Settings</li>
+          <li><strong>Opt out</strong> of push notifications through your device settings</li>
+          <li><strong>Request a portable copy</strong> of your data by contacting us</li>
+          <li><strong>Object</strong> to data processing or request restriction</li>
+        </ul>
+        <p>
+          If you are located in the EEA, you have additional rights under GDPR, including the right
+          to lodge a complaint with your local data protection authority (in France: the
+          <a href="https://www.cnil.fr" target="_blank" rel="noopener">CNIL</a>).
+        </p>
+        <p>
+          To exercise any of these rights, contact us at
+          <a href="mailto:legal@runova.app">legal@runova.app</a>.
+          We will respond within 30 days.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>10. Children's Privacy</h3>
+        <p>
+          Runova is not directed at children under 13 years of age. We do not knowingly collect personal
+          information from children under 13. If you believe that a child under 13 has provided us with
+          personal data, please contact us at
+          <a href="mailto:legal@runova.app">legal@runova.app</a>
+          so we can promptly delete it.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>11. Changes to This Privacy Policy</h3>
+        <p>
+          We may update this Privacy Policy from time to time. When we do, we will revise the "Last
+          updated" date at the top of this page. For significant changes, we will notify users through
+          an in-app notice or push notification.
+        </p>
+        <p>
+          Your continued use of the App after any changes constitutes acceptance of the updated Privacy
+          Policy. We encourage you to review this page periodically.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>12. Contact Us</h3>
+        <p>
+          For any privacy-related questions, data requests, or concerns, contact us at:
+        </p>
+        <p>
+          <strong>Email:</strong> <a href="mailto:legal@runova.app">legal@runova.app</a><br>
+          <strong>Publisher:</strong> AR Digital<br>
+          <strong>Location:</strong> France
+        </p>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ==================== TERMS OF SERVICE ==================== -->
+    <section id="terms">
+      <h2>Terms of Service</h2>
+      <p class="effective-date">Effective date: February 23, 2026 &mdash; Last updated: February 26, 2026</p>
+
+      <div class="card">
+        <h3>1. Acceptance of Terms</h3>
+        <p>
+          By downloading, installing, or using the Runova mobile application (the "App"), you agree to
+          be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use
+          the App.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>2. Description of Service</h3>
+        <p>
+          Runova is a mobile fitness application that combines a Couch-to-5K running programme with
+          virtual creature evolution mechanics. The App provides interval training sessions, progress
+          tracking, and a gamified creature-raising experience designed to motivate users to build a
+          running habit.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>3. User Accounts</h3>
+        <p>
+          Accounts are created anonymously via Firebase Authentication. No personal information is
+          required to create an account. You are responsible for maintaining access to your device.
+          We are not responsible for any loss of progress resulting from device loss, factory reset,
+          or account deletion.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>4. Subscriptions and Payments</h3>
+        <p>
+          Runova offers optional premium subscriptions managed through Google Play:
+        </p>
+        <ul>
+          <li>Monthly, semi-annual, and annual subscription plans are available</li>
+          <li>Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current
+            billing period</li>
+          <li>Payment is charged to your Google Play account at confirmation of purchase</li>
+          <li>You can manage or cancel your subscription at any time through
+            <strong>Google Play Store &gt; Subscriptions</strong></li>
+          <li>No refunds are provided for partial subscription periods, except as required by applicable
+            law or Google Play's refund policies</li>
+        </ul>
+        <p>
+          Free users have access to the core Couch-to-5K programme and 6 creature species. Premium
+          unlocks additional species, creature slots, and exclusive content.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>5. Health Data and Fitness Disclaimer</h3>
+        <p>
+          Runova may request access to Health Connect data for step counting and exercise tracking.
+          This integration is entirely optional and can be disabled at any time through Android Settings.
+        </p>
+        <p>
+          <strong>Important:</strong> Runova is not a medical application. The App does not provide
+          medical advice and is not a substitute for professional health guidance. Always consult a
+          healthcare professional before starting a new exercise programme, especially if you have
+          pre-existing health conditions. You exercise at your own risk.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>6. User Conduct</h3>
+        <p>You agree not to:</p>
+        <ul>
+          <li>Reverse-engineer, decompile, or disassemble the App</li>
+          <li>Attempt to circumvent subscription or payment mechanisms</li>
+          <li>Use the App for any unlawful purpose</li>
+          <li>Interfere with or disrupt the App's servers or networks</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>7. Intellectual Property</h3>
+        <p>
+          All content in Runova, including but not limited to creature designs, animations, artwork,
+          sounds, and software code, is owned by Runova or its licensors and is protected by applicable
+          intellectual property laws. You may not reproduce, distribute, modify, or create derivative
+          works without prior written permission.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>8. Limitation of Liability</h3>
+        <p>
+          The App is provided "as is" and "as available" without warranties of any kind, either express
+          or implied. To the maximum extent permitted by applicable law:
+        </p>
+        <ul>
+          <li>We are not liable for any physical injuries sustained while exercising</li>
+          <li>We are not responsible for data loss, service interruptions, or device compatibility issues</li>
+          <li>Our total liability shall not exceed the amount you paid for the App in the 12 months
+            preceding the claim</li>
+        </ul>
+        <p>
+          Nothing in these Terms excludes or limits liability that cannot be excluded under applicable
+          law (including liability for fraud or gross negligence).
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>9. Termination</h3>
+        <p>
+          We reserve the right to suspend or terminate your access to the App at any time for violation
+          of these Terms. You may stop using the App at any time by uninstalling it and, optionally,
+          deleting your data via Settings.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>10. Modifications to Terms</h3>
+        <p>
+          We reserve the right to modify these Terms at any time. When significant changes are made, we
+          will notify users through an in-app notice. The "Last updated" date at the top of this section
+          reflects the most recent revision.
+        </p>
+        <p>
+          Continued use of the App after changes constitutes acceptance of the updated Terms. If you do
+          not agree with the changes, you should stop using the App.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>11. Governing Law and Dispute Resolution</h3>
+        <p>
+          These Terms are governed by and construed in accordance with the laws of France. Any disputes
+          arising from or relating to these Terms or the use of the App shall be subject to the
+          exclusive jurisdiction of the courts of Paris, France.
+        </p>
+        <p>
+          If you are a consumer in the European Union, you may also be entitled to use the
+          <a href="https://ec.europa.eu/consumers/odr" target="_blank" rel="noopener">EU Online Dispute
+          Resolution platform</a>.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>12. Contact</h3>
+        <p>
+          For questions about these Terms of Service, contact us at:
+        </p>
+        <p>
+          <strong>Email:</strong> <a href="mailto:legal@runova.app">legal@runova.app</a><br>
+          <strong>Publisher:</strong> AR Digital<br>
+          <strong>Location:</strong> France
+        </p>
+      </div>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 AR Digital. All rights reserved.</p>
+      <p>This page is hosted for Google Play Store compliance.</p>
+    </footer>
+
+  </div>
+</body>
+</html>
